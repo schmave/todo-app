@@ -1,0 +1,12 @@
+[project]
+name = "todo-app"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "django>=6.1.4",
+]
+
+[dependency-groups]
+dev = [
+    "honcho>=2.0.0",
+]
